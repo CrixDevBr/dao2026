@@ -1,0 +1,16 @@
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\bin\Debug\net9.0\Wps_Dao_2026.deps.json
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\bin\Debug\net9.0\Wps_Dao_2026.dll
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\bin\Debug\net9.0\Wps_Dao_2026.pdb
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\bin\Debug\net9.0\Wps_Model_2012.dll
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\bin\Debug\net9.0\Wps_Model_2012.dll.config
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\obj\Debug\net9.0\Wps_Dao_2026.csproj.AssemblyReference.cache
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\obj\Debug\net9.0\Wps_Dao_2026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\obj\Debug\net9.0\Wps_Dao_2026.AssemblyInfoInputs.cache
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\obj\Debug\net9.0\Wps_Dao_2026.AssemblyInfo.cs
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\obj\Debug\net9.0\Wps_Dao_2026.csproj.CoreCompileInputs.cache
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\obj\Debug\net9.0\Wps_Dao_.563C54CF.Up2Date
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\obj\Debug\net9.0\Wps_Dao_2026.dll
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\obj\Debug\net9.0\refint\Wps_Dao_2026.dll
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\obj\Debug\net9.0\Wps_Dao_2026.pdb
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\obj\Debug\net9.0\ref\Wps_Dao_2026.dll
+C:\Users\cristiano\source\repos\Wpa_Dao_2026\bin\Debug\net9.0\Wps_Encrypt.dll
